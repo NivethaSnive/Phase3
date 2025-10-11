@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1759987077941,
+    "items": [
+      {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "price": 699
+      }
+    ],
+    "customer": {
+      "name": "Nivetha",
+      "email": "123@gamil.com",
+      "phone": "0123456789",
+      "address": "murugesh palya banglore"
+    },
+    "createdAt": "9/10/2025, 10:47:57 am"
+  },
+  {
+    "id": 1759987491480,
+    "items": [
+      {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "price": 699
+      }
+    ],
+    "customer": {
+      "name": "Krupa",
+      "email": "Kru123@gmail.com",
+      "phone": "2345678912",
+      "address": "garden city"
+    },
+    "createdAt": "9/10/2025, 10:54:51 am"
+  },
+  {
+    "id": 1760062561306,
+    "items": [
+      {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "price": 699
+      }
+    ],
+    "customer": {
+      "name": "Mounitha",
+      "email": "mouni123@gmail.com",
+      "phone": "9876543291",
+      "address": "123 street main road"
+    },
+    "createdAt": "10/10/2025, 7:46:01 am"
+  }
+]
